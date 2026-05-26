@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sudoku Solver</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Sudoku Solver using DFS and Backtracking</h1>
+
+        <div class="main">
+
+            <div>
+
+                <div class="board" id="board"></div>
+
+                <div class="controls">
+                    <button onclick="solveSudoku()">Solve</button>
+                    <button onclick="clearBoard()">Reset</button>
+                    <button onclick="loadExample()">Example</button>
+                </div>
+
+            </div>
+
+            <div class="info">
+
+                <h2>About Project</h2>
+
+                <p>
+                    This project solves Sudoku using
+                    Depth First Search (DFS) and Backtracking.
+                </p>
+
+                <p>
+                    DFS explores one path completely
+                    before trying another path.
+                </p>
+
+                <p>
+                    Backtracking removes incorrect choices
+                    and searches for another valid solution.
+                </p>
+
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
